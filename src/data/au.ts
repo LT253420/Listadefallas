@@ -52,5 +52,10 @@ export const authorizedUsers: Record<string, AuthorizedUser> = {
   "tuillierlucass@gmail.com": {
     passwordHash: "4ef40ccfb4dedb122941d6b4c1561c3f219e373fd0d738ed3507059fadf83579",
     active: true,
-  },
+    },
+    "pamelab504609@gmail.com": {
+        passwordHash: "c1679d637e23449a195cab6862811d54a8826bd7a23fd77b62e1631362abd2b1",
+        active: true,
+      },
+  
 };
