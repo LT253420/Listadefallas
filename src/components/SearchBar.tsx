@@ -219,7 +219,7 @@ export const SearchBar: React.FC<SearchBarProps> = ({
       {showSuggestions && filteredSuggestions.length > 0 && (
         <div
           className={cn(
-            'absolute top-full left-0 right-0 mt-2 z-[100]',
+            'relative w-full mt-2',
             'bg-[var(--bg-elevated)]',
             'border border-[var(--border-color)]',
             'rounded-lg overflow-hidden',

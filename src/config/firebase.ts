@@ -25,6 +25,7 @@
 // Importamos las funciones necesarias de Firebase
 import { initializeApp } from 'firebase/app';
 import { getAuth, GoogleAuthProvider } from 'firebase/auth';
+import { getFirestore } from 'firebase/firestore';
 
 /**
  * CONFIGURACION DEL PROYECTO FIREBASE
@@ -71,6 +72,7 @@ const app = initializeApp(firebaseConfig);
  * - Escuchar cambios de sesion (onAuthStateChanged)
  */
 export const auth = getAuth(app);
+export const db = getFirestore(app);
 
 /**
  * PROVEEDOR DE GOOGLE
